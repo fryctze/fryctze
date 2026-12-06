@@ -16,19 +16,19 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 05 November 2026 - To: 05 December 2026
+From: 06 November 2026 - To: 04 December 2026
 
-Total Time: 125 hrs 37 mins
+Total Time: 120 hrs 8 mins
 
-Markdown     69 hrs 52 mins        ██████████████░░░░░░░░░░░   55.61 %
-SQL          33 hrs 57 mins        ██████▓░░░░░░░░░░░░░░░░░░   27.03 %
-C#           10 hrs 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.26 %
-Json         3 hrs 32 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.81 %
-Text         1 hrs 58 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.57 %
-Typescript   1 hrs 10 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.92 %
-YAML         0 hrs 29 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.39 %
-Html         0 hrs 14 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.19 %
-XML          0 hrs 5 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
+Markdown     66 hrs 41 mins        ██████████████░░░░░░░░░░░   55.51 %
+SQL          32 hrs 13 mins        ██████▓░░░░░░░░░░░░░░░░░░   26.82 %
+C#           10 hrs 18 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.57 %
+Json         3 hrs 18 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.74 %
+Text         1 hrs 58 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.64 %
+Typescript   1 hrs 10 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.96 %
+YAML         0 hrs 29 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 %
+Html         0 hrs 14 mins         ░░░░░░░░░░░░░░░░░░░░░░░░░   00.20 %
+XML          0 hrs 5 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 %
 ```
 
 <!--END_SECTION:waka-->
